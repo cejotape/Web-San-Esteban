@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rutas & Aventuras — Excursiones y Turismo Activo</title>
+  <meta name="description" content="Empresa de turismo activo: kayak, canoa, senderismo, motocross y más. Reserva tus rutas y excursiones con guías titulados.">
+  <style>
+    :root{
+      --accent-1: #0ea5a4; /* teal */
+      --accent-2: #06b6d4; /* cyan */
+      --dark: #0f172a;
+      --muted: #94a3b8;
+      --card: rgba(255,255,255,0.06);
+      --glass: rgba(255,255,255,0.06);
+      --radius: 16px;
+      --max-width: 1100px;
+      --glass-border: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(6,182,212,0.06), transparent), linear-gradient(180deg,#f8fafc 0%, #f1f5f9 100%);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+    }
+    header{
+      background: linear-gradient(135deg,var(--accent-1),var(--accent-2));
+      color:white;
+      padding:28px 20px;
+      position:sticky;top:0;z-index:50;box-shadow:0 6px 20px rgba(12,18,27,0.12)
+    }
+    .nav{max-width:var(--max-width);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .brand svg{width:44px;height:44px}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;align-items:center}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    .cta{background:rgba(255,255,255,0.15);padding:8px 14px;border-radius:999px}
+
+    .hero{max-width:var(--max-width);margin:28px auto;padding:36px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.85));border-radius:20px;display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .features{display:flex;gap:10px;flex-wrap:wrap}
+    .feature{background:var(--card);padding:10px 12px;border-radius:12px;font-weight:600}
+    .booking{padding:18px;background:linear-gradient(180deg,rgba(255,255,255,0.98),white);border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.06)}
+    .booking label{display:block;font-size:13px;color:#374151;margin-bottom:6px}
+    .booking input,.booking select{width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef2;margin-bottom:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,var(--dark),#0b1220);color:white;text-decoration:none;font-weight:700}
+
+    main{max-width:var(--max-width);margin:22px auto;padding:0 20px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+    .card h3{margin:6px 0 10px}
+    .card p{color:var(--muted);margin:0 0 10px}
+    .icon{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(6,182,212,0.12),rgba(14,165,164,0.08));font-weight:700}
+
+    .gallery{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+    .gallery img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+
+    .about{display:flex;gap:18px;align-items:center}
+    footer{max-width:var(--max-width);margin:40px auto;padding:24px 20px;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:1fr}
+    }
+
+    /* small animations */
+    .pulse{animation:pulse 3s infinite}
+    @keyframes pulse{0%{transform:translateY(0)}50%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+
+    /* badges */
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,rgba(14,165,164,0.12),rgba(6,182,212,0.08));font-weight:700}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12c0-4.97 4.03-9 9-9s9 4.03 9 9-4.03 9-9 9S3 16.97 3 12z" fill="white" opacity="0.06"/><path d="M7 13c0 0 2-5 5-5s5 5 5 5" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Rutas & Aventuras
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#rutas">Rutas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto" class="cta">Reservar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Vive la naturaleza. Vive la aventura.</h1>
+      <p>Organizamos excursiones y rutas guiadas en kayak, canoa, senderismo y motocross. Guías titulados, material homologado y rutas para todos los niveles.</p>
+      <div class="features">
+        <span class="feature">Kayak & Canoa</span>
+        <span class="feature">Motocross</span>
+        <span class="feature">Senderismo</span>
+        <span class="feature">Grupos & Empresas</span>
+      </div>
+      <div style="margin-top:18px">
+        <a class="btn" href="#contacto">Contactar y reservar</a>
+      </div>
+      <div style="margin-top:18px;color:var(--muted)"><strong>Horario:</strong> 08:00 — 20:00 · Tel: +34 650 899 536</div>
+    </div>
+
+    <aside class="booking pulse">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong>Reserva rápida</strong>
+        <span class="badge">Disponibilidad inmediata</span>
+      </div>
+      <label for="actividad">Actividad</label>
+      <select id="actividad">
+        <option>Kayak - Ría del Mar</option>
+        <option>Canoa - Tramo Río Verde</option>
+        <option>Senderismo - Sierra Norte</option>
+        <option>Motocross - Circuito El Valle</option>
+        <option>Escalada - La Pedriza</option>
+      </select>
+      <label for="fecha">Fecha</label>
+      <input id="fecha" type="date">
+      <label for="personas">Personas</label>
+      <input id="personas" type="number" min="1" value="2">
+      <label for="nombre">Nombre</label>
+      <input id="nombre" type="text" placeholder="Tu nombre">
+      <a class="btn" href="#contacto" style="display:block;text-align:center;margin-top:6px">Enviar solicitud</a>
+    </aside>
+  </section>
+
+  <main>
+    <section id="servicios" class="grid">
+      <article class="card">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">🛶</div>
+          <div>
+            <h3>Kayak & Canoa</h3>
+            <p>Rutas guiadas por rías y lagunas. Inclusión de material y briefing de seguridad.</p>
+            <div style="margin-top:8px"><strong>Duración:</strong> 2–4 horas</div>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">🥾</div>
+          <div>
+            <h3>Senderismo</h3>
+            <p>Rutas para todos los niveles: panorámicas, de montaña y de interpretación ambiental.</p>
+            <div style="margin-top:8px"><strong>Nivel:</strong> fácil / medio / avanzado</div>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">🏍️</div>
+          <div>
+            <h3>Motocross</h3>
+            <p>Excursiones off-road con apoyo logístico y asistencia. Requiere carnet y experiencia mínima.</p>
+            <div style="margin-top:8px"><strong>Requisitos:</strong> casco homologado</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="rutas" style="margin-top:22px">
+      <h2>Nuestras rutas destacadas</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px">
+        <div class="card">
+          <h3>Travesía en kayak</h3>
+          <p>Ruta por el río Duero, avistamiento de aves y paradas para hacer picnic.</p>
+        </div>
+        <div class="card">
+          <h3>Sendero del Mirador</h3>
+          <p>Ruta circular con vistas panorámicas y guía botánico opcional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" style="margin-top:22px">
+      <h2>Galería</h2>
+      <div class="gallery" style="margin-top:12px">
+        <div style="display:grid;grid-template-rows:1fr 1fr;gap:12px">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.FTAg9hLBfW8WX9Q7tNiw6wHaEc?r=0&pid=Api" alt="Castillo de San Esteban de Gormaz">
+          <img src="https://i0.wp.com/www.soriaestademoda.org/wp-content/uploads/2019/03/53139022_853369675012238_8988896397637976064_n.jpg?resize=960%2C720&ssl=1" alt="Senda del Duero">
+        </div>
+        <div style="display:grid;gap:12px">
+          <img src="https://i.ytimg.com/vi/sAPYMwHT8jU/maxresdefault.jpg" alt="Piragüismo">
+          <img src="https://www.sanestebandegormaz.org/multimedia/noticias/xl-3-0-1684236053.jpg" alt="Circuito de motocross">
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:22px">
+      <h2>Contacto</h2>
+      <div class="card" style="display:flex;gap:18px;align-items:center">
+        <div style="flex:1">
+          <p>¿Listo para la aventura? Envíanos un correo o rellena el formulario y te responderemos en 24–48h.</p>
+          <p><strong>Email:</strong> info@rutas-y-aventuras.es · <strong>Tel:</strong> +34 650 899 536</p>
+        </div>
+        <form style="flex:1;display:grid;gap:8px" onsubmit="event.preventDefault();alert('Formulario de ejemplo — conecta con tu backend');">
+          <input placeholder="Nombre" required>
+          <input placeholder="Email" type="email" required>
+          <select><option>Actividad de interés</option><option>Kayak</option><option>Canoa</option><option>Senderismo</option><option>Motocross</option></select>
+          <textarea placeholder="Mensaje" rows="3"></textarea>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;gap:12px;align-items:center">
+      <div>&copy; 2025 Rutas & Aventuras · Turismo Activo</div>
+      <div style="color:var(--muted)">Síguenos: Instagram viajessanesteban</div>
+    </div>
+  </footer>
+
+  <script>
+    // small interactions
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id = a.getAttribute('href');
+      if(id.length>1){
+        e.preventDefault();
+        document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'});
+      }
+    }));
+  </script>
+</body>
+</html>
